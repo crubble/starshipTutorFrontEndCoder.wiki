@@ -1,4 +1,4 @@
-Welcome to the starshipTutor's Front End Coder wiki!
+The full Front End Coder program will be available in July 2020.
 
 ## Front End Coding
 
